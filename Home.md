@@ -4,4 +4,4 @@ problem：
 
 【1】error: could not find GNU awk
 
-sudo apt-get install gawk
+     sudo apt-get install gawk
